@@ -1,0 +1,15 @@
+{
+  "color": "#14532d",
+  "accent": "#fbbf24",
+  "out": "icons",
+  "alt": "BalanceFables icon: a level balance beam on a stand, with a gold pan hanging from each end",
+  "symbol": [
+    { "rect": [0.14, 0.30, 0.72, 0.05], "fill": "paper" },
+    { "poly": [[0.50, 0.31], [0.40, 0.76], [0.60, 0.76]], "fill": "paper" },
+    { "rect": [0.30, 0.76, 0.40, 0.06], "fill": "paper" },
+    { "rect": [0.215, 0.35, 0.02, 0.13], "fill": "paper" },
+    { "rect": [0.765, 0.35, 0.02, 0.13], "fill": "paper" },
+    { "poly": [[0.11, 0.48], [0.34, 0.48], [0.30, 0.58], [0.15, 0.58]], "fill": "accent" },
+    { "poly": [[0.66, 0.48], [0.89, 0.48], [0.85, 0.58], [0.70, 0.58]], "fill": "accent" }
+  ]
+}
