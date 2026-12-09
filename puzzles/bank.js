@@ -3,94 +3,10 @@ window.BALANCEFABLES_BANK = {
  "game": "BalanceFables",
  "seed": "balancefables-v1",
  "generator": "build-bank.js v1",
- "firstDay": "2026-12-21",
+ "firstDay": "2026-12-10",
  "daily": [
   {
    "id": "ba-d-0001",
-   "template": "ineq-shift",
-   "concept": "inequalities",
-   "level": 1,
-   "title": "Keep it balanced",
-   "prompt": "Solve x + 2 < 7.",
-   "choices": [
-    "x < 9",
-    "x ≤ 5",
-    "x < 5",
-    "x > 5"
-   ],
-   "answer": 2,
-   "explanation": "Subtract 2 on both sides: x < 7 − 2 = 5. Adding or subtracting never turns an inequality around. x < 9: moved the 2 across without changing its sign. x ≤ 5: changed < to ≤: whether the end point is included doesn't change. x > 5: turned the inequality around, but only multiplying or dividing by a negative does that.",
-   "moral": "Adding the same number to both sides keeps an inequality pointing the same way.",
-   "difficultyInputs": {
-    "level": 1,
-    "steps": 1,
-    "size": 2
-   },
-   "difficulty": 3,
-   "seed": "balancefables-v1:w0-1:0",
-   "capstone": false,
-   "date": "2026-12-21",
-   "serial": 1,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "ba-d-0002",
-   "template": "eq-linear",
-   "concept": "equations",
-   "level": 1,
-   "title": "Solve it",
-   "prompt": "Solve 9x − 6 = 12.",
-   "choices": [
-    "x = 18",
-    "x = 22/3",
-    "x = 2/3",
-    "x = 2"
-   ],
-   "answer": 3,
-   "explanation": "Undo the steps in reverse: add 6 on both sides (9x = 18), then divide both sides by 9. x = 18: stopped at 9x = 18 and forgot to divide. x = 22/3: divided first, and only the 12: undo the steps in reverse order, the 6 first. x = 2/3: subtracted 6 instead of adding it.",
-   "moral": "Whatever you do to one side, do to the other, in reverse order.",
-   "difficultyInputs": {
-    "level": 1,
-    "steps": 2,
-    "size": 3
-   },
-   "difficulty": 3.75,
-   "seed": "balancefables-v1:w0-0:0",
-   "capstone": false,
-   "date": "2026-12-22",
-   "serial": 2,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "ba-d-0003",
-   "template": "frac-split",
-   "concept": "fractions",
-   "level": 2,
-   "title": "Divide every term",
-   "prompt": "Which equals (x + 48)/6?",
-   "choices": [
-    "6x + 288",
-    "x + 8",
-    "x/6 + 8",
-    "x/6 + 48"
-   ],
-   "answer": 2,
-   "explanation": "Dividing the top by 6 divides every term: x/6 and 48/6 = 8. 6x + 288: multiplied by 6 instead of dividing. x + 8: divided only the 48 by 6. x/6 + 48: divided only the x.",
-   "moral": "A fraction bar divides the whole top, every term of it.",
-   "difficultyInputs": {
-    "level": 2,
-    "steps": 1,
-    "size": 2
-   },
-   "difficulty": 5,
-   "seed": "balancefables-v1:w0-3:0",
-   "capstone": false,
-   "date": "2026-12-23",
-   "serial": 3,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "ba-d-0004",
    "template": "expr-square",
    "concept": "expressions",
    "level": 2,
@@ -113,12 +29,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 5.75,
    "seed": "balancefables-v1:w0-2:0",
    "capstone": false,
-   "date": "2026-12-24",
-   "serial": 4,
-   "puzzleVersion": 1
+   "date": "2026-12-10",
+   "serial": 1,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0005",
+   "id": "ba-d-0002",
    "template": "exp-fraction",
    "concept": "exponents",
    "level": 3,
@@ -141,12 +57,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 7.25,
    "seed": "balancefables-v1:w0-5:0",
    "capstone": false,
-   "date": "2026-12-25",
-   "serial": 5,
-   "puzzleVersion": 1
+   "date": "2026-12-11",
+   "serial": 2,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0006",
+   "id": "ba-d-0003",
    "template": "rad-extraneous",
    "concept": "radicals",
    "level": 3,
@@ -169,12 +85,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 8.75,
    "seed": "balancefables-v1:w0-4:0",
    "capstone": false,
-   "date": "2026-12-26",
-   "serial": 6,
-   "puzzleVersion": 1
+   "date": "2026-12-12",
+   "serial": 3,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0007",
+   "id": "ba-d-0004",
    "template": "cap-cancel-trap",
    "concept": "mixed",
    "level": "capstone",
@@ -197,12 +113,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 10.75,
    "seed": "balancefables-v1:w0-cap:0",
    "capstone": true,
-   "date": "2026-12-27",
-   "serial": 7,
-   "puzzleVersion": 1
+   "date": "2026-12-13",
+   "serial": 4,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0008",
+   "id": "ba-d-0005",
    "template": "expr-distribute",
    "concept": "expressions",
    "level": 1,
@@ -225,12 +141,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 3,
    "seed": "balancefables-v1:w1-1:0",
    "capstone": false,
-   "date": "2026-12-28",
-   "serial": 8,
-   "puzzleVersion": 1
+   "date": "2026-12-14",
+   "serial": 5,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0009",
+   "id": "ba-d-0006",
    "template": "eq-divide-form",
    "concept": "equations",
    "level": 1,
@@ -253,12 +169,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 3.75,
    "seed": "balancefables-v1:w1-0:0",
    "capstone": false,
-   "date": "2026-12-29",
-   "serial": 9,
-   "puzzleVersion": 1
+   "date": "2026-12-15",
+   "serial": 6,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0010",
+   "id": "ba-d-0007",
    "template": "ineq-flip",
    "concept": "inequalities",
    "level": 2,
@@ -281,12 +197,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "balancefables-v1:w1-2:0",
    "capstone": false,
-   "date": "2026-12-30",
-   "serial": 10,
-   "puzzleVersion": 1
+   "date": "2026-12-16",
+   "serial": 7,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0011",
+   "id": "ba-d-0008",
    "template": "frac-solve",
    "concept": "fractions",
    "level": 2,
@@ -309,12 +225,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 6.25,
    "seed": "balancefables-v1:w1-3:0",
    "capstone": false,
-   "date": "2026-12-31",
-   "serial": 11,
-   "puzzleVersion": 1
+   "date": "2026-12-17",
+   "serial": 8,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0012",
+   "id": "ba-d-0009",
    "template": "rad-simplify",
    "concept": "radicals",
    "level": 3,
@@ -337,12 +253,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "balancefables-v1:w1-4:0",
    "capstone": false,
-   "date": "2027-01-01",
-   "serial": 12,
-   "puzzleVersion": 1
+   "date": "2026-12-18",
+   "serial": 9,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0013",
+   "id": "ba-d-0010",
    "template": "sys-count",
    "concept": "systems",
    "level": 3,
@@ -365,12 +281,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 8.5,
    "seed": "balancefables-v1:w1-5:0",
    "capstone": false,
-   "date": "2027-01-02",
-   "serial": 13,
-   "puzzleVersion": 1
+   "date": "2026-12-19",
+   "serial": 10,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0014",
+   "id": "ba-d-0011",
    "template": "cap-ineq-fraction",
    "concept": "mixed",
    "level": "capstone",
@@ -393,12 +309,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 10.75,
    "seed": "balancefables-v1:w1-cap:0",
    "capstone": true,
-   "date": "2027-01-03",
-   "serial": 14,
-   "puzzleVersion": 1
+   "date": "2026-12-20",
+   "serial": 11,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0015",
+   "id": "ba-d-0012",
    "template": "expr-collect",
    "concept": "expressions",
    "level": 1,
@@ -421,12 +337,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 3.5,
    "seed": "balancefables-v1:w2-0:0",
    "capstone": false,
-   "date": "2027-01-04",
-   "serial": 15,
-   "puzzleVersion": 1
+   "date": "2026-12-21",
+   "serial": 12,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0016",
+   "id": "ba-d-0013",
    "template": "frac-add",
    "concept": "fractions",
    "level": 1,
@@ -449,12 +365,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 3.5,
    "seed": "balancefables-v1:w2-1:5",
    "capstone": false,
-   "date": "2027-01-05",
-   "serial": 16,
-   "puzzleVersion": 1
+   "date": "2026-12-22",
+   "serial": 13,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0017",
+   "id": "ba-d-0014",
    "template": "eq-bracket",
    "concept": "equations",
    "level": 2,
@@ -477,12 +393,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 5.75,
    "seed": "balancefables-v1:w2-2:0",
    "capstone": false,
-   "date": "2027-01-06",
-   "serial": 17,
-   "puzzleVersion": 1
+   "date": "2026-12-23",
+   "serial": 14,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0018",
+   "id": "ba-d-0015",
    "template": "ineq-compound",
    "concept": "inequalities",
    "level": 2,
@@ -505,12 +421,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 5.75,
    "seed": "balancefables-v1:w2-3:0",
    "capstone": false,
-   "date": "2027-01-07",
-   "serial": 18,
-   "puzzleVersion": 1
+   "date": "2026-12-24",
+   "serial": 15,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0019",
+   "id": "ba-d-0016",
    "template": "eq-factor",
    "concept": "equations",
    "level": 3,
@@ -533,12 +449,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 8,
    "seed": "balancefables-v1:w2-4:0",
    "capstone": false,
-   "date": "2027-01-08",
-   "serial": 19,
-   "puzzleVersion": 1
+   "date": "2026-12-25",
+   "serial": 16,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0020",
+   "id": "ba-d-0017",
    "template": "eq-abs",
    "concept": "equations",
    "level": 3,
@@ -561,12 +477,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 8,
    "seed": "balancefables-v1:w2-5:0",
    "capstone": false,
-   "date": "2027-01-09",
-   "serial": 20,
-   "puzzleVersion": 1
+   "date": "2026-12-26",
+   "serial": 17,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0021",
+   "id": "ba-d-0018",
    "template": "cap-sum-squares",
    "concept": "mixed",
    "level": "capstone",
@@ -589,12 +505,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 11,
    "seed": "balancefables-v1:w2-cap:0",
    "capstone": true,
-   "date": "2027-01-10",
-   "serial": 21,
-   "puzzleVersion": 1
+   "date": "2026-12-27",
+   "serial": 18,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0022",
+   "id": "ba-d-0019",
    "template": "rad-sum",
    "concept": "radicals",
    "level": 1,
@@ -617,12 +533,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 3,
    "seed": "balancefables-v1:w3-0:0",
    "capstone": false,
-   "date": "2027-01-11",
-   "serial": 22,
-   "puzzleVersion": 1
+   "date": "2026-12-28",
+   "serial": 19,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0023",
+   "id": "ba-d-0020",
    "template": "exp-product",
    "concept": "exponents",
    "level": 1,
@@ -645,12 +561,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 3,
    "seed": "balancefables-v1:w3-1:0",
    "capstone": false,
-   "date": "2027-01-12",
-   "serial": 23,
-   "puzzleVersion": 1
+   "date": "2026-12-29",
+   "serial": 20,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0024",
+   "id": "ba-d-0021",
    "template": "rad-principal",
    "concept": "radicals",
    "level": 2,
@@ -673,12 +589,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 5.25,
    "seed": "balancefables-v1:w3-3:0",
    "capstone": false,
-   "date": "2027-01-13",
-   "serial": 24,
-   "puzzleVersion": 1
+   "date": "2026-12-30",
+   "serial": 21,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0025",
+   "id": "ba-d-0022",
    "template": "sys-sum-diff",
    "concept": "systems",
    "level": 2,
@@ -701,12 +617,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 6,
    "seed": "balancefables-v1:w3-2:0",
    "capstone": false,
-   "date": "2027-01-14",
-   "serial": 25,
-   "puzzleVersion": 1
+   "date": "2026-12-31",
+   "serial": 22,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0026",
+   "id": "ba-d-0023",
    "template": "ineq-square",
    "concept": "inequalities",
    "level": 3,
@@ -729,12 +645,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 8,
    "seed": "balancefables-v1:w3-4:0",
    "capstone": false,
-   "date": "2027-01-15",
-   "serial": 26,
-   "puzzleVersion": 1
+   "date": "2027-01-01",
+   "serial": 23,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0027",
+   "id": "ba-d-0024",
    "template": "expr-factor",
    "concept": "expressions",
    "level": 3,
@@ -757,12 +673,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 8.25,
    "seed": "balancefables-v1:w3-5:0",
    "capstone": false,
-   "date": "2027-01-16",
-   "serial": 27,
-   "puzzleVersion": 1
+   "date": "2027-01-02",
+   "serial": 24,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0028",
+   "id": "ba-d-0025",
    "template": "cap-exp-equation",
    "concept": "mixed",
    "level": "capstone",
@@ -785,12 +701,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 10.75,
    "seed": "balancefables-v1:w3-cap:0",
    "capstone": true,
-   "date": "2027-01-17",
-   "serial": 28,
-   "puzzleVersion": 1
+   "date": "2027-01-03",
+   "serial": 25,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0029",
+   "id": "ba-d-0026",
    "template": "exp-negative",
    "concept": "exponents",
    "level": 1,
@@ -813,12 +729,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "balancefables-v1:w4-0:0",
    "capstone": false,
-   "date": "2027-01-18",
-   "serial": 29,
-   "puzzleVersion": 1
+   "date": "2027-01-04",
+   "serial": 26,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0030",
+   "id": "ba-d-0027",
    "template": "exp-sum-square",
    "concept": "exponents",
    "level": 1,
@@ -841,12 +757,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 3,
    "seed": "balancefables-v1:w4-1:0",
    "capstone": false,
-   "date": "2027-01-19",
-   "serial": 30,
-   "puzzleVersion": 1
+   "date": "2027-01-05",
+   "serial": 27,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0031",
+   "id": "ba-d-0028",
    "template": "exp-power-power",
    "concept": "exponents",
    "level": 2,
@@ -869,12 +785,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 5,
    "seed": "balancefables-v1:w4-3:0",
    "capstone": false,
-   "date": "2027-01-20",
-   "serial": 31,
-   "puzzleVersion": 1
+   "date": "2027-01-06",
+   "serial": 28,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0032",
+   "id": "ba-d-0029",
    "template": "sys-eliminate",
    "concept": "systems",
    "level": 2,
@@ -897,12 +813,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 6,
    "seed": "balancefables-v1:w4-2:0",
    "capstone": false,
-   "date": "2027-01-21",
-   "serial": 32,
-   "puzzleVersion": 1
+   "date": "2027-01-07",
+   "serial": 29,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0033",
+   "id": "ba-d-0030",
    "template": "frac-terms",
    "concept": "fractions",
    "level": 3,
@@ -925,12 +841,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "balancefables-v1:w4-5:0",
    "capstone": false,
-   "date": "2027-01-22",
-   "serial": 33,
-   "puzzleVersion": 1
+   "date": "2027-01-08",
+   "serial": 30,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0034",
+   "id": "ba-d-0031",
    "template": "expr-domain",
    "concept": "expressions",
    "level": 3,
@@ -953,12 +869,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 8.25,
    "seed": "balancefables-v1:w4-4:0",
    "capstone": false,
-   "date": "2027-01-23",
-   "serial": 34,
-   "puzzleVersion": 1
+   "date": "2027-01-09",
+   "serial": 31,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0035",
+   "id": "ba-d-0032",
    "template": "cap-reciprocal",
    "concept": "mixed",
    "level": "capstone",
@@ -981,12 +897,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 10.75,
    "seed": "balancefables-v1:w4-cap:0",
    "capstone": true,
-   "date": "2027-01-24",
-   "serial": 35,
-   "puzzleVersion": 1
+   "date": "2027-01-10",
+   "serial": 32,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0036",
+   "id": "ba-d-0033",
    "template": "ineq-shift",
    "concept": "inequalities",
    "level": 1,
@@ -1009,12 +925,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 3,
    "seed": "balancefables-v1:w5-1:0",
    "capstone": false,
-   "date": "2027-01-25",
-   "serial": 36,
-   "puzzleVersion": 1
+   "date": "2027-01-11",
+   "serial": 33,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0037",
+   "id": "ba-d-0034",
    "template": "eq-linear",
    "concept": "equations",
    "level": 1,
@@ -1037,12 +953,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 3.75,
    "seed": "balancefables-v1:w5-0:0",
    "capstone": false,
-   "date": "2027-01-26",
-   "serial": 37,
-   "puzzleVersion": 1
+   "date": "2027-01-12",
+   "serial": 34,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0038",
+   "id": "ba-d-0035",
    "template": "frac-split",
    "concept": "fractions",
    "level": 2,
@@ -1065,12 +981,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 5,
    "seed": "balancefables-v1:w5-3:0",
    "capstone": false,
-   "date": "2027-01-27",
-   "serial": 38,
-   "puzzleVersion": 1
+   "date": "2027-01-13",
+   "serial": 35,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0039",
+   "id": "ba-d-0036",
    "template": "expr-square",
    "concept": "expressions",
    "level": 2,
@@ -1093,12 +1009,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 5.75,
    "seed": "balancefables-v1:w5-2:0",
    "capstone": false,
-   "date": "2027-01-28",
-   "serial": 39,
-   "puzzleVersion": 1
+   "date": "2027-01-14",
+   "serial": 36,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0040",
+   "id": "ba-d-0037",
    "template": "exp-fraction",
    "concept": "exponents",
    "level": 3,
@@ -1121,12 +1037,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 7.25,
    "seed": "balancefables-v1:w5-5:1",
    "capstone": false,
-   "date": "2027-01-29",
-   "serial": 40,
-   "puzzleVersion": 1
+   "date": "2027-01-15",
+   "serial": 37,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0041",
+   "id": "ba-d-0038",
    "template": "rad-extraneous",
    "concept": "radicals",
    "level": 3,
@@ -1149,12 +1065,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 8.75,
    "seed": "balancefables-v1:w5-4:0",
    "capstone": false,
-   "date": "2027-01-30",
-   "serial": 41,
-   "puzzleVersion": 1
+   "date": "2027-01-16",
+   "serial": 38,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0042",
+   "id": "ba-d-0039",
    "template": "cap-cancel-trap",
    "concept": "mixed",
    "level": "capstone",
@@ -1177,12 +1093,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 10.75,
    "seed": "balancefables-v1:w5-cap:0",
    "capstone": true,
-   "date": "2027-01-31",
-   "serial": 42,
-   "puzzleVersion": 1
+   "date": "2027-01-17",
+   "serial": 39,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0043",
+   "id": "ba-d-0040",
    "template": "expr-distribute",
    "concept": "expressions",
    "level": 1,
@@ -1205,12 +1121,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 3,
    "seed": "balancefables-v1:w6-1:0",
    "capstone": false,
-   "date": "2027-02-01",
-   "serial": 43,
-   "puzzleVersion": 1
+   "date": "2027-01-18",
+   "serial": 40,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0044",
+   "id": "ba-d-0041",
    "template": "eq-divide-form",
    "concept": "equations",
    "level": 1,
@@ -1233,12 +1149,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 3.75,
    "seed": "balancefables-v1:w6-0:0",
    "capstone": false,
-   "date": "2027-02-02",
-   "serial": 44,
-   "puzzleVersion": 1
+   "date": "2027-01-19",
+   "serial": 41,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0045",
+   "id": "ba-d-0042",
    "template": "ineq-flip",
    "concept": "inequalities",
    "level": 2,
@@ -1261,12 +1177,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "balancefables-v1:w6-2:0",
    "capstone": false,
-   "date": "2027-02-03",
-   "serial": 45,
-   "puzzleVersion": 1
+   "date": "2027-01-20",
+   "serial": 42,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0046",
+   "id": "ba-d-0043",
    "template": "frac-solve",
    "concept": "fractions",
    "level": 2,
@@ -1289,12 +1205,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 6.25,
    "seed": "balancefables-v1:w6-3:0",
    "capstone": false,
-   "date": "2027-02-04",
-   "serial": 46,
-   "puzzleVersion": 1
+   "date": "2027-01-21",
+   "serial": 43,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0047",
+   "id": "ba-d-0044",
    "template": "rad-simplify",
    "concept": "radicals",
    "level": 3,
@@ -1317,12 +1233,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "balancefables-v1:w6-4:0",
    "capstone": false,
-   "date": "2027-02-05",
-   "serial": 47,
-   "puzzleVersion": 1
+   "date": "2027-01-22",
+   "serial": 44,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0048",
+   "id": "ba-d-0045",
    "template": "sys-count",
    "concept": "systems",
    "level": 3,
@@ -1345,12 +1261,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 8.5,
    "seed": "balancefables-v1:w6-5:0",
    "capstone": false,
-   "date": "2027-02-06",
-   "serial": 48,
-   "puzzleVersion": 1
+   "date": "2027-01-23",
+   "serial": 45,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0049",
+   "id": "ba-d-0046",
    "template": "cap-ineq-fraction",
    "concept": "mixed",
    "level": "capstone",
@@ -1373,12 +1289,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 10.75,
    "seed": "balancefables-v1:w6-cap:0",
    "capstone": true,
-   "date": "2027-02-07",
-   "serial": 49,
-   "puzzleVersion": 1
+   "date": "2027-01-24",
+   "serial": 46,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0050",
+   "id": "ba-d-0047",
    "template": "expr-collect",
    "concept": "expressions",
    "level": 1,
@@ -1401,12 +1317,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 3.5,
    "seed": "balancefables-v1:w7-0:0",
    "capstone": false,
-   "date": "2027-02-08",
-   "serial": 50,
-   "puzzleVersion": 1
+   "date": "2027-01-25",
+   "serial": 47,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0051",
+   "id": "ba-d-0048",
    "template": "frac-add",
    "concept": "fractions",
    "level": 1,
@@ -1429,12 +1345,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 3.5,
    "seed": "balancefables-v1:w7-1:2",
    "capstone": false,
-   "date": "2027-02-09",
-   "serial": 51,
-   "puzzleVersion": 1
+   "date": "2027-01-26",
+   "serial": 48,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0052",
+   "id": "ba-d-0049",
    "template": "eq-bracket",
    "concept": "equations",
    "level": 2,
@@ -1457,12 +1373,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 5.75,
    "seed": "balancefables-v1:w7-2:2",
    "capstone": false,
-   "date": "2027-02-10",
-   "serial": 52,
-   "puzzleVersion": 1
+   "date": "2027-01-27",
+   "serial": 49,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0053",
+   "id": "ba-d-0050",
    "template": "ineq-compound",
    "concept": "inequalities",
    "level": 2,
@@ -1485,12 +1401,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 5.75,
    "seed": "balancefables-v1:w7-3:0",
    "capstone": false,
-   "date": "2027-02-11",
-   "serial": 53,
-   "puzzleVersion": 1
+   "date": "2027-01-28",
+   "serial": 50,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0054",
+   "id": "ba-d-0051",
    "template": "eq-factor",
    "concept": "equations",
    "level": 3,
@@ -1513,12 +1429,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 8,
    "seed": "balancefables-v1:w7-4:0",
    "capstone": false,
-   "date": "2027-02-12",
-   "serial": 54,
-   "puzzleVersion": 1
+   "date": "2027-01-29",
+   "serial": 51,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0055",
+   "id": "ba-d-0052",
    "template": "eq-abs",
    "concept": "equations",
    "level": 3,
@@ -1541,12 +1457,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 8,
    "seed": "balancefables-v1:w7-5:0",
    "capstone": false,
-   "date": "2027-02-13",
-   "serial": 55,
-   "puzzleVersion": 1
+   "date": "2027-01-30",
+   "serial": 52,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0056",
+   "id": "ba-d-0053",
    "template": "cap-sum-squares",
    "concept": "mixed",
    "level": "capstone",
@@ -1569,12 +1485,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 11,
    "seed": "balancefables-v1:w7-cap:0",
    "capstone": true,
-   "date": "2027-02-14",
-   "serial": 56,
-   "puzzleVersion": 1
+   "date": "2027-01-31",
+   "serial": 53,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0057",
+   "id": "ba-d-0054",
    "template": "rad-sum",
    "concept": "radicals",
    "level": 1,
@@ -1597,12 +1513,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 3,
    "seed": "balancefables-v1:w8-0:0",
    "capstone": false,
-   "date": "2027-02-15",
-   "serial": 57,
-   "puzzleVersion": 1
+   "date": "2027-02-01",
+   "serial": 54,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0058",
+   "id": "ba-d-0055",
    "template": "exp-product",
    "concept": "exponents",
    "level": 1,
@@ -1625,12 +1541,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 3,
    "seed": "balancefables-v1:w8-1:0",
    "capstone": false,
-   "date": "2027-02-16",
-   "serial": 58,
-   "puzzleVersion": 1
+   "date": "2027-02-02",
+   "serial": 55,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0059",
+   "id": "ba-d-0056",
    "template": "rad-principal",
    "concept": "radicals",
    "level": 2,
@@ -1653,12 +1569,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 5.25,
    "seed": "balancefables-v1:w8-3:0",
    "capstone": false,
-   "date": "2027-02-17",
-   "serial": 59,
-   "puzzleVersion": 1
+   "date": "2027-02-03",
+   "serial": 56,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0060",
+   "id": "ba-d-0057",
    "template": "sys-sum-diff",
    "concept": "systems",
    "level": 2,
@@ -1681,12 +1597,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 6,
    "seed": "balancefables-v1:w8-2:0",
    "capstone": false,
-   "date": "2027-02-18",
-   "serial": 60,
-   "puzzleVersion": 1
+   "date": "2027-02-04",
+   "serial": 57,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0061",
+   "id": "ba-d-0058",
    "template": "ineq-square",
    "concept": "inequalities",
    "level": 3,
@@ -1709,12 +1625,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 8,
    "seed": "balancefables-v1:w8-4:0",
    "capstone": false,
-   "date": "2027-02-19",
-   "serial": 61,
-   "puzzleVersion": 1
+   "date": "2027-02-05",
+   "serial": 58,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0062",
+   "id": "ba-d-0059",
    "template": "expr-factor",
    "concept": "expressions",
    "level": 3,
@@ -1737,12 +1653,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 8.25,
    "seed": "balancefables-v1:w8-5:0",
    "capstone": false,
-   "date": "2027-02-20",
-   "serial": 62,
-   "puzzleVersion": 1
+   "date": "2027-02-06",
+   "serial": 59,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0063",
+   "id": "ba-d-0060",
    "template": "cap-exp-equation",
    "concept": "mixed",
    "level": "capstone",
@@ -1765,12 +1681,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 10.75,
    "seed": "balancefables-v1:w8-cap:0",
    "capstone": true,
-   "date": "2027-02-21",
-   "serial": 63,
-   "puzzleVersion": 1
+   "date": "2027-02-07",
+   "serial": 60,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0064",
+   "id": "ba-d-0061",
    "template": "exp-negative",
    "concept": "exponents",
    "level": 1,
@@ -1793,12 +1709,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "balancefables-v1:w9-0:1",
    "capstone": false,
-   "date": "2027-02-22",
-   "serial": 64,
-   "puzzleVersion": 1
+   "date": "2027-02-08",
+   "serial": 61,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0065",
+   "id": "ba-d-0062",
    "template": "exp-sum-square",
    "concept": "exponents",
    "level": 1,
@@ -1821,12 +1737,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 3,
    "seed": "balancefables-v1:w9-1:0",
    "capstone": false,
-   "date": "2027-02-23",
-   "serial": 65,
-   "puzzleVersion": 1
+   "date": "2027-02-09",
+   "serial": 62,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0066",
+   "id": "ba-d-0063",
    "template": "exp-power-power",
    "concept": "exponents",
    "level": 2,
@@ -1849,12 +1765,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 5,
    "seed": "balancefables-v1:w9-3:0",
    "capstone": false,
-   "date": "2027-02-24",
-   "serial": 66,
-   "puzzleVersion": 1
+   "date": "2027-02-10",
+   "serial": 63,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0067",
+   "id": "ba-d-0064",
    "template": "sys-eliminate",
    "concept": "systems",
    "level": 2,
@@ -1877,12 +1793,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 6,
    "seed": "balancefables-v1:w9-2:3",
    "capstone": false,
-   "date": "2027-02-25",
-   "serial": 67,
-   "puzzleVersion": 1
+   "date": "2027-02-11",
+   "serial": 64,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0068",
+   "id": "ba-d-0065",
    "template": "frac-terms",
    "concept": "fractions",
    "level": 3,
@@ -1905,12 +1821,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "balancefables-v1:w9-5:0",
    "capstone": false,
-   "date": "2027-02-26",
-   "serial": 68,
-   "puzzleVersion": 1
+   "date": "2027-02-12",
+   "serial": 65,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0069",
+   "id": "ba-d-0066",
    "template": "expr-domain",
    "concept": "expressions",
    "level": 3,
@@ -1933,12 +1849,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 8.25,
    "seed": "balancefables-v1:w9-4:0",
    "capstone": false,
-   "date": "2027-02-27",
-   "serial": 69,
-   "puzzleVersion": 1
+   "date": "2027-02-13",
+   "serial": 66,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0070",
+   "id": "ba-d-0067",
    "template": "cap-reciprocal",
    "concept": "mixed",
    "level": "capstone",
@@ -1961,12 +1877,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 10.75,
    "seed": "balancefables-v1:w9-cap:0",
    "capstone": true,
-   "date": "2027-02-28",
-   "serial": 70,
-   "puzzleVersion": 1
+   "date": "2027-02-14",
+   "serial": 67,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0071",
+   "id": "ba-d-0068",
    "template": "ineq-shift",
    "concept": "inequalities",
    "level": 1,
@@ -1989,12 +1905,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 3,
    "seed": "balancefables-v1:w10-1:0",
    "capstone": false,
-   "date": "2027-03-01",
-   "serial": 71,
-   "puzzleVersion": 1
+   "date": "2027-02-15",
+   "serial": 68,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0072",
+   "id": "ba-d-0069",
    "template": "eq-linear",
    "concept": "equations",
    "level": 1,
@@ -2017,12 +1933,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 3.75,
    "seed": "balancefables-v1:w10-0:0",
    "capstone": false,
-   "date": "2027-03-02",
-   "serial": 72,
-   "puzzleVersion": 1
+   "date": "2027-02-16",
+   "serial": 69,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0073",
+   "id": "ba-d-0070",
    "template": "frac-split",
    "concept": "fractions",
    "level": 2,
@@ -2045,12 +1961,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 5,
    "seed": "balancefables-v1:w10-3:0",
    "capstone": false,
-   "date": "2027-03-03",
-   "serial": 73,
-   "puzzleVersion": 1
+   "date": "2027-02-17",
+   "serial": 70,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0074",
+   "id": "ba-d-0071",
    "template": "expr-square",
    "concept": "expressions",
    "level": 2,
@@ -2073,12 +1989,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 5.75,
    "seed": "balancefables-v1:w10-2:0",
    "capstone": false,
-   "date": "2027-03-04",
-   "serial": 74,
-   "puzzleVersion": 1
+   "date": "2027-02-18",
+   "serial": 71,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0075",
+   "id": "ba-d-0072",
    "template": "exp-fraction",
    "concept": "exponents",
    "level": 3,
@@ -2101,12 +2017,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 7.25,
    "seed": "balancefables-v1:w10-5:1",
    "capstone": false,
-   "date": "2027-03-05",
-   "serial": 75,
-   "puzzleVersion": 1
+   "date": "2027-02-19",
+   "serial": 72,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0076",
+   "id": "ba-d-0073",
    "template": "rad-extraneous",
    "concept": "radicals",
    "level": 3,
@@ -2129,12 +2045,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 8.75,
    "seed": "balancefables-v1:w10-4:0",
    "capstone": false,
-   "date": "2027-03-06",
-   "serial": 76,
-   "puzzleVersion": 1
+   "date": "2027-02-20",
+   "serial": 73,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0077",
+   "id": "ba-d-0074",
    "template": "cap-cancel-trap",
    "concept": "mixed",
    "level": "capstone",
@@ -2157,12 +2073,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 10.75,
    "seed": "balancefables-v1:w10-cap:1",
    "capstone": true,
-   "date": "2027-03-07",
-   "serial": 77,
-   "puzzleVersion": 1
+   "date": "2027-02-21",
+   "serial": 74,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0078",
+   "id": "ba-d-0075",
    "template": "expr-distribute",
    "concept": "expressions",
    "level": 1,
@@ -2185,12 +2101,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 3,
    "seed": "balancefables-v1:w11-1:0",
    "capstone": false,
-   "date": "2027-03-08",
-   "serial": 78,
-   "puzzleVersion": 1
+   "date": "2027-02-22",
+   "serial": 75,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0079",
+   "id": "ba-d-0076",
    "template": "eq-divide-form",
    "concept": "equations",
    "level": 1,
@@ -2213,12 +2129,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 3.75,
    "seed": "balancefables-v1:w11-0:0",
    "capstone": false,
-   "date": "2027-03-09",
-   "serial": 79,
-   "puzzleVersion": 1
+   "date": "2027-02-23",
+   "serial": 76,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0080",
+   "id": "ba-d-0077",
    "template": "ineq-flip",
    "concept": "inequalities",
    "level": 2,
@@ -2241,12 +2157,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "balancefables-v1:w11-2:0",
    "capstone": false,
-   "date": "2027-03-10",
-   "serial": 80,
-   "puzzleVersion": 1
+   "date": "2027-02-24",
+   "serial": 77,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0081",
+   "id": "ba-d-0078",
    "template": "frac-solve",
    "concept": "fractions",
    "level": 2,
@@ -2269,12 +2185,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 6.25,
    "seed": "balancefables-v1:w11-3:0",
    "capstone": false,
-   "date": "2027-03-11",
-   "serial": 81,
-   "puzzleVersion": 1
+   "date": "2027-02-25",
+   "serial": 78,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0082",
+   "id": "ba-d-0079",
    "template": "rad-simplify",
    "concept": "radicals",
    "level": 3,
@@ -2297,12 +2213,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "balancefables-v1:w11-4:1",
    "capstone": false,
-   "date": "2027-03-12",
-   "serial": 82,
-   "puzzleVersion": 1
+   "date": "2027-02-26",
+   "serial": 79,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0083",
+   "id": "ba-d-0080",
    "template": "sys-count",
    "concept": "systems",
    "level": 3,
@@ -2325,12 +2241,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 8.5,
    "seed": "balancefables-v1:w11-5:0",
    "capstone": false,
-   "date": "2027-03-13",
-   "serial": 83,
-   "puzzleVersion": 1
+   "date": "2027-02-27",
+   "serial": 80,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0084",
+   "id": "ba-d-0081",
    "template": "cap-ineq-fraction",
    "concept": "mixed",
    "level": "capstone",
@@ -2353,12 +2269,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 10.75,
    "seed": "balancefables-v1:w11-cap:0",
    "capstone": true,
-   "date": "2027-03-14",
-   "serial": 84,
-   "puzzleVersion": 1
+   "date": "2027-02-28",
+   "serial": 81,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0085",
+   "id": "ba-d-0082",
    "template": "expr-collect",
    "concept": "expressions",
    "level": 1,
@@ -2381,12 +2297,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 3.5,
    "seed": "balancefables-v1:w12-0:0",
    "capstone": false,
-   "date": "2027-03-15",
-   "serial": 85,
-   "puzzleVersion": 1
+   "date": "2027-03-01",
+   "serial": 82,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0086",
+   "id": "ba-d-0083",
    "template": "frac-add",
    "concept": "fractions",
    "level": 1,
@@ -2409,12 +2325,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 3.5,
    "seed": "balancefables-v1:w12-1:0",
    "capstone": false,
-   "date": "2027-03-16",
-   "serial": 86,
-   "puzzleVersion": 1
+   "date": "2027-03-02",
+   "serial": 83,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0087",
+   "id": "ba-d-0084",
    "template": "eq-bracket",
    "concept": "equations",
    "level": 2,
@@ -2437,12 +2353,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 5.75,
    "seed": "balancefables-v1:w12-2:1",
    "capstone": false,
-   "date": "2027-03-17",
-   "serial": 87,
-   "puzzleVersion": 1
+   "date": "2027-03-03",
+   "serial": 84,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0088",
+   "id": "ba-d-0085",
    "template": "ineq-compound",
    "concept": "inequalities",
    "level": 2,
@@ -2465,12 +2381,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 5.75,
    "seed": "balancefables-v1:w12-3:0",
    "capstone": false,
-   "date": "2027-03-18",
-   "serial": 88,
-   "puzzleVersion": 1
+   "date": "2027-03-04",
+   "serial": 85,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0089",
+   "id": "ba-d-0086",
    "template": "eq-factor",
    "concept": "equations",
    "level": 3,
@@ -2493,12 +2409,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 8,
    "seed": "balancefables-v1:w12-4:0",
    "capstone": false,
-   "date": "2027-03-19",
-   "serial": 89,
-   "puzzleVersion": 1
+   "date": "2027-03-05",
+   "serial": 86,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0090",
+   "id": "ba-d-0087",
    "template": "eq-abs",
    "concept": "equations",
    "level": 3,
@@ -2521,12 +2437,12 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 8,
    "seed": "balancefables-v1:w12-5:0",
    "capstone": false,
-   "date": "2027-03-20",
-   "serial": 90,
-   "puzzleVersion": 1
+   "date": "2027-03-06",
+   "serial": 87,
+   "puzzleVersion": 2
   },
   {
-   "id": "ba-d-0091",
+   "id": "ba-d-0088",
    "template": "cap-sum-squares",
    "concept": "mixed",
    "level": "capstone",
@@ -2549,9 +2465,9 @@ window.BALANCEFABLES_BANK = {
    "difficulty": 11,
    "seed": "balancefables-v1:w12-cap:0",
    "capstone": true,
-   "date": "2027-03-21",
-   "serial": 91,
-   "puzzleVersion": 1
+   "date": "2027-03-07",
+   "serial": 88,
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
