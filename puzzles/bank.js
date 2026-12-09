@@ -2468,6 +2468,90 @@ window.BALANCEFABLES_BANK = {
    "date": "2027-03-07",
    "serial": 88,
    "puzzleVersion": 2
+  },
+  {
+   "id": "ba-d-0089",
+   "template": "ineq-shift",
+   "concept": "inequalities",
+   "level": 1,
+   "title": "Keep it balanced",
+   "prompt": "Solve x + 2 < 7.",
+   "choices": [
+    "x < 9",
+    "x ≤ 5",
+    "x < 5",
+    "x > 5"
+   ],
+   "answer": 2,
+   "explanation": "Subtract 2 on both sides: x < 7 − 2 = 5. Adding or subtracting never turns an inequality around. x < 9: moved the 2 across without changing its sign. x ≤ 5: changed < to ≤: whether the end point is included doesn't change. x > 5: turned the inequality around, but only multiplying or dividing by a negative does that.",
+   "moral": "Adding the same number to both sides keeps an inequality pointing the same way.",
+   "difficultyInputs": {
+    "level": 1,
+    "steps": 1,
+    "size": 2
+   },
+   "difficulty": 3,
+   "seed": "balancefables-v1:w0-1:0",
+   "capstone": false,
+   "date": "2027-03-22",
+   "serial": 89,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ba-d-0090",
+   "template": "eq-linear",
+   "concept": "equations",
+   "level": 1,
+   "title": "Solve it",
+   "prompt": "Solve 9x − 6 = 12.",
+   "choices": [
+    "x = 18",
+    "x = 22/3",
+    "x = 2/3",
+    "x = 2"
+   ],
+   "answer": 3,
+   "explanation": "Undo the steps in reverse: add 6 on both sides (9x = 18), then divide both sides by 9. x = 18: stopped at 9x = 18 and forgot to divide. x = 22/3: divided first, and only the 12: undo the steps in reverse order, the 6 first. x = 2/3: subtracted 6 instead of adding it.",
+   "moral": "Whatever you do to one side, do to the other, in reverse order.",
+   "difficultyInputs": {
+    "level": 1,
+    "steps": 2,
+    "size": 3
+   },
+   "difficulty": 3.75,
+   "seed": "balancefables-v1:w0-0:0",
+   "capstone": false,
+   "date": "2027-03-23",
+   "serial": 90,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ba-d-0091",
+   "template": "frac-split",
+   "concept": "fractions",
+   "level": 2,
+   "title": "Divide every term",
+   "prompt": "Which equals (x + 48)/6?",
+   "choices": [
+    "6x + 288",
+    "x + 8",
+    "x/6 + 8",
+    "x/6 + 48"
+   ],
+   "answer": 2,
+   "explanation": "Dividing the top by 6 divides every term: x/6 and 48/6 = 8. 6x + 288: multiplied by 6 instead of dividing. x + 8: divided only the 48 by 6. x/6 + 48: divided only the x.",
+   "moral": "A fraction bar divides the whole top, every term of it.",
+   "difficultyInputs": {
+    "level": 2,
+    "steps": 1,
+    "size": 2
+   },
+   "difficulty": 5,
+   "seed": "balancefables-v1:w0-3:0",
+   "capstone": false,
+   "date": "2027-03-24",
+   "serial": 91,
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [
